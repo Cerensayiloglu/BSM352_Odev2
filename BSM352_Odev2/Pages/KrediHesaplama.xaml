@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_Odev2.Pages.KrediHesaplama"
+             Title="Kredi Hesaplama"
+             BackgroundColor="#EAF4FA">
+    <ScrollView>
+        <VerticalStackLayout Spacing="20">
+            <Label Text="kredi hesaplama"
+                   FontSize="27"
+                   FontAttributes="Bold"
+                   TextColor="#183B56"
+                   HorizontalOptions="Center" />
+            <Label Text="Kredi bilgilerinizi girerek aylık taksit tutarınızı hesaplayabilirsiniz."
+                   FontSize="14"
+                   HorizontalOptions="Center" />
+            <Border BackgroundColor="White"
+                    StrokeThickness="0"
+                    Padding="20"
+                    StrokeShape="RoundRectangle 20">
+                    <VerticalStackLayout Spacing="15">
+                        <Label Text="Kredi Türü"
+                                   FontAttributes="Bold"
+                                   TextColor="#183B56"/>
+                        <Picker x:Name="KrediTuruPicker"
+                                Title="kredi türünü seçiniz">
+                            <Picker.Items>
+                                <x:String>ihtiyaç kredisi</x:String>
+                                <x:String>Konut kredisi</x:String>
+                                <x:String>Taşıt Kredisi</x:String>
+                                <x:String>Ticari Kredisi</x:String>
+                        </Picker.Items>
+                
+                        </Picker>
+                        <Label Text="Kredi Tutarı (TL)"
+                               FontAttributes="Bold"
+                               TextColor="#183B56" />
+                        <Entry x:Name="TutarEntry"
+                               Placeholder="100000"
+                               Keyboard="Numeric"
+                            />
+                        <Label Text="Yıllık Faiz Oranı (%)"
+                               FontAttributes="Bold"
+                               TextColor="#183B56"/>
+                        <Entry x:Name="FaizEntry"
+                               Placeholder=" örn:24"
+                               Keyboard="Numeric"/>
+                        <Label Text="Vade Süresi"
+                                   FontAttributes="Bold"
+                                   TextColor="#183B56" />
+
+                        <Label x:Name="VadeLabel"
+                                   Text="12 Ay"
+                                   FontSize="17"
+                                   FontAttributes="Bold"
+                                   TextColor="#286B91"
+                                   HorizontalOptions="Center" />
+                        <Slider x:Name="VadeSlider"
+                                Minimum="1"
+                                Maximum="20"
+                                Value="12"
+                                MinimumTrackColor="#286B91"
+                                MaximumTrackColor="#B8D3E2"
+                                ThumbColor="#286B91"
+                                ValueChanged="VadeSlider_ValueChanged" />
+                        <Button Text="Hesapla"
+                                    BackgroundColor="#286B91"
+                                    TextColor="White"
+                                    CornerRadius="14"
+                                    HeightRequest="52"
+                                    Clicked="Hesapla_Clicked" />
+
+                        <Label x:Name="SonucLabel"
+                                   Text="Hesaplama sonucu burada gösterilecektir."
+                                   FontSize="15"
+                                   TextColor="#183B56"
+                                   HorizontalTextAlignment="Center" />
+                    </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

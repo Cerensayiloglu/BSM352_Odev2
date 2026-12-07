@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_Odev2.Pages.AnaSayfa"
+             Title="Ana Sayfa"
+             BackgroundColor="#EAF4FA">
+    <ScrollView>
+        <VerticalStackLayout Spacing="20">
+            <Label Text="Öğrenci Asistanım"
+                   FontSize="27"
+                   FontAttributes="Bold"
+                   TextColor="#183B56"
+                   HorizontalOptions="Center"
+                   Margin="0,15,0,0"/>
+            <Label
+                Text="hoşgeldin"
+                FontSize="16"
+                TextColor="#668398"
+                HorizontalOptions="Center" />
+            <Border
+                BackgroundColor="White"
+                StrokeThickness="0"
+                Padding="20"
+                StrokeShape="RoundRectangle 20">
+                <VerticalStackLayout>
+                    <Image
+                        Source="foto.jpeg"
+                        HeightRequest="130"
+                        WidthRequest="130"
+                        Aspect="AspectFill" />
+                    <Label
+                        Text="müslüme Ceren Sayıloğlu"
+                        FontSize="21"
+                        FontAttributes="Bold"
+                        TextColor="#183B56"
+                        HorizontalOptions="Center"/>
+                    <Label
+                        Text="Bartın Üniversitesi"
+                        FontSize="15"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center" />
+                    <Label Text="Bilgisayar Mühendisliği"
+                           FontSize="14"
+                           TextColor="#668398"
+                           HorizontalOptions="Center" />
+
+
+                </VerticalStackLayout>
+
+            </Border>
+            <Label Text="Uygulama İşlemleri"
+                   FontSize="21"
+                   FontAttributes="Bold"
+                   TextColor="#183B56" />
+            <Button Text=" 💰 Kredi Hesaplama"
+                    BackgroundColor="#286B91"
+                    TextColor="White"
+                    CornerRadius="14"
+                    HeightRequest="55"
+                    Clicked="KrediSayfasinaGit" />
+            <Button
+                Text=" ⚖️ VKI Hesaplama"
+                BackgroundColor="#397F9F"
+                TextColor="White"
+                CornerRadius="14"
+                HeightRequest="55"
+                Clicked="VKISayfasinaGit" />
+            <Button
+                Text=" 🎨 Renk Seçici"
+                BackgroundColor="#568FA9"
+                TextColor="White"
+                CornerRadius="14"
+                HeightRequest="55"
+                Clicked="RenkSayfasinaGit" />
+            
+            <Label Text="BSM352 - Görsel Programlama"
+                   FontSize="12"
+                   TextColor="#8299A8"
+                   HorizontalOptions="Center"
+                   Margin="0,10,0,10"/>
+
+
+
+
+
+
+        </VerticalStackLayout>
+        
+        
+        
+        
+        
+    </ScrollView>
+</ContentPage>
